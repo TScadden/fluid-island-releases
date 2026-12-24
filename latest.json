@@ -1,6 +1,1 @@
-{
-  "versionCode": 81,
-  "versionName": "1.24.0",
-  "apk": "https://github.com/TScadden/fluid-island-releases/releases/download/v1.24.0/tysons-island-onefluid-1.24.0.apk",
-  "notes": "Adds Game Day sports: live popups for your picked teams."
-}
+{"versionCode": 82, "versionName": "1.24.1", "apk": "https://github.com/TScadden/fluid-island-releases/releases/download/v1.24.1/tysons-island-onefluid-1.24.1.apk", "notes": "Adds the My teams picker."}
